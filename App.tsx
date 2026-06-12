@@ -9,8 +9,7 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
 import {
-  SafeAreaProvider,
-  useSafeAreaInsets,
+  SafeAreaProvider
 } from 'react-native-safe-area-context';
 import { Screen } from './screen';
 
@@ -26,7 +25,6 @@ function App() {
 }
 
 function AppContent() {
-  const safeAreaInsets = useSafeAreaInsets();
 
   return (
     <View style={styles.container}>
