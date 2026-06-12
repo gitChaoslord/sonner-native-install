@@ -6,21 +6,24 @@
  */
 
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
-
 import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
 import {
   SafeAreaProvider
 } from 'react-native-safe-area-context';
 import { Screen } from './screen';
+import { Toaster } from 'sonner-native';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
 
   return (
-    <SafeAreaProvider>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <AppContent />
-    </SafeAreaProvider>
+    <GestureHandlerRootView>
+      <SafeAreaProvider>
+        <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
+        <AppContent />
+      </SafeAreaProvider>
+    </GestureHandlerRootView>
+
   );
 }
 
@@ -28,9 +31,8 @@ function AppContent() {
 
   return (
     <View style={styles.container}>
-      <GestureHandlerRootView>
-        <Screen />
-      </GestureHandlerRootView>
+      <Screen />
+      <Toaster />
     </View>
   );
 }

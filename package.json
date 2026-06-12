@@ -6,7 +6,7 @@
     "android": "react-native run-android",
     "ios": "react-native run-ios",
     "lint": "eslint .",
-    "start": "react-native start",
+    "start": "react-native start --reset-cache",
     "test": "jest"
   },
   "dependencies": {
@@ -15,7 +15,9 @@
     "react-native-gesture-handler": "^2.32.0",
     "react-native-reanimated": "^4.4.1",
     "react-native-safe-area-context": "^5.5.2",
-    "react-native-worklets": "^0.9.2"
+    "react-native-svg": "^15.15.5",
+    "react-native-worklets": "^0.9.2",
+    "sonner-native": "^0.26.1"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
