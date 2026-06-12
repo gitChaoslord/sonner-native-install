@@ -5,12 +5,14 @@
  * @format
  */
 
-import { NewAppScreen } from '@react-native/new-app-screen';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
+
 import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
 import {
   SafeAreaProvider,
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
+import { Screen } from './screen';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
@@ -28,10 +30,9 @@ function AppContent() {
 
   return (
     <View style={styles.container}>
-      <NewAppScreen
-        templateFileName="App.tsx"
-        safeAreaInsets={safeAreaInsets}
-      />
+      <GestureHandlerRootView>
+        <Screen />
+      </GestureHandlerRootView>
     </View>
   );
 }
